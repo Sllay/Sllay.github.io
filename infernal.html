@@ -16,13 +16,49 @@ a.obra img{width:92px;border-radius:10px;border:2px solid #8f1024}
 a.obra h2{margin:0 0 6px;font-size:21px;letter-spacing:1px}
 a.obra p{margin:0;color:#d8b7bc;line-height:1.45;font-size:15px}
 .voltar{display:inline-block;color:#d8b7bc;text-decoration:none;margin-bottom:8px}
-.rodape{color:#8d7a80;font-size:13px;margin-top:28px;line-height:1.6}</style></head><body><main>
-<a class="voltar" href="index.html">← obras</a><br>
+.rodape{color:#8d7a80;font-size:13px;margin-top:28px;line-height:1.6}.lang{position:fixed;top:14px;right:14px;z-index:10;text-align:right}.lang>button{background:#171020;color:#fff;border:1px solid #8f1024;border-radius:999px;padding:8px 14px;font-size:14px;cursor:pointer}#langMenu{margin-top:6px;background:#171020;border:1px solid #8f1024;border-radius:12px;overflow:hidden}#langMenu button{display:block;width:100%;background:none;border:0;color:#fff;padding:10px 16px;font-size:15px;cursor:pointer;text-align:left}#langMenu button:hover{background:#8f1024}</style></head><body data-doc="doc_infernal"><main>
+<a class="voltar" href="index.html" data-i18n="voltar">← obras</a><br>
 <img class="capa" src="https://uploads.spiritfanfiction.com/historias/capas/202612/the-infernal-world-26986640-211220260054.jpg" alt="Capa de The Infernal World">
-<h1>THE INFERNAL WORLD</h1><p class="sub">by BadKing • dark fantasy isekai +18</p>
-<p class="gancho">Ele reencarnou filho de uma escrava, foi jogado numa mina para morrer — e voltou devorando monstros.</p>
-<a class="btn" href="https://www.wattpad.com/story/421706826-the-infernal-world">Ler no Wattpad<small>Português • capítulos seg / qua / sex</small></a>
-<a class="btn" href="https://www.spiritfanfiction.com/historia/the-infernal-world-26986640">Ler no Spirit<small>Português</small></a>
-<a class="btn" href="https://www.wattpad.com/story/421766548-the-infernal-world">Read on Wattpad<small>English</small></a>
-<a class="btn" href="https://www.wattpad.com/story/421767557-the-infernal-world">Wattpad에서 읽기<small>한국어</small></a>
-<p class="rodape">Temporada 1 completa em ebook na Amazon Kindle.</p></main></body></html>
+<h1>THE INFERNAL WORLD</h1><p class="sub" data-i18n="infernal_sub">by BadKing • dark fantasy isekai +18</p>
+<p class="gancho" data-i18n="infernal_gancho">Ele reencarnou filho de uma escrava, foi jogado numa mina para morrer — e voltou devorando monstros.</p>
+<a class="btn" href="https://www.wattpad.com/story/421706826-the-infernal-world"><span data-i18n="ler_wattpad">Ler no Wattpad</span><small data-i18n="capitulos">Português • capítulos seg / qua / sex</small></a>
+<a class="btn" href="https://www.spiritfanfiction.com/historia/the-infernal-world-26986640"><span data-i18n="ler_spirit">Ler no Spirit</span><small data-i18n="portugues">Português</small></a>
+<a class="btn" href="https://www.wattpad.com/story/421766548-the-infernal-world"><span data-i18n="ler_wattpad">Read on Wattpad</span><small data-i18n="ingles">English</small></a>
+<a class="btn" href="https://www.wattpad.com/story/421767557-the-infernal-world"><span data-i18n="ler_wattpad">Wattpad에서 읽기</span><small data-i18n="coreano">한국어</small></a>
+<p class="rodape" data-i18n="kindle">Temporada 1 completa em ebook na Amazon Kindle.</p>
+<div class="lang"><button id="langBtn" type="button">🌐 <span id="langAtual">PT-BR</span></button>
+<div id="langMenu" hidden>
+<button type="button" data-lang="pt">Português (BR)</button>
+<button type="button" data-lang="en">English</button>
+<button type="button" data-lang="ko">한국어</button>
+</div></div>
+<script>
+const T={
+pt:{obras:"obras",voltar:"← obras",infernal_gancho:"Ele reencarnou filho de uma escrava, foi jogado numa mina para morrer — e voltou devorando monstros.",infernal_sub:"by BadKing • dark fantasy isekai +18",imperatriz_titulo:"A IMPERATRIZ SE APAIXONOU PELO BOBO DA CORTE",imperatriz_gancho:"A imperatriz mais respeitada do império. O bobo que ninguém levava a sério. E ela, corrompendo ele um pouco mais a cada noite.",imperatriz_card:"Dark romance +18. A imperatriz mais respeitada do império, o bobo que ninguém levava a sério — e ela corrompendo ele.",infernal_card:"Dark fantasy isekai +18. Ele reencarnou filho de uma escrava, foi jogado numa mina para morrer — e voltou devorando monstros.",imperatriz_sub:"by BadKing • dark romance +18",ler_wattpad:"Ler no Wattpad",ler_spirit:"Ler no Spirit",capitulos:"Português • capítulos seg / qua / sex",portugues:"Português",ingles:"English",coreano:"한국어",kindle:"Temporada 1 completa em ebook na Amazon Kindle.",em_breve:"em breve",ebook:"Ebook na Amazon Kindle",producao:"Temporada 1 em produção.",doc_home:"BadKing — Obras",doc_infernal:"The Infernal World — BadKing",doc_imperatriz:"A Imperatriz se Apaixonou pelo Bobo da Corte — BadKing"},
+en:{obras:"works",voltar:"← works",infernal_gancho:"He was reborn as the son of a slave, thrown into a mine to die — and came back devouring monsters.",infernal_sub:"by BadKing • dark fantasy isekai +18",imperatriz_titulo:"THE EMPRESS FELL IN LOVE WITH THE COURT JESTER",imperatriz_gancho:"The most respected empress in the empire. The jester nobody took seriously. And her, corrupting him a little more every night.",imperatriz_card:"Dark romance +18. The most respected empress in the empire, the jester nobody took seriously — and her corrupting him.",infernal_card:"Dark fantasy isekai +18. He was reborn as the son of a slave, thrown into a mine to die — and came back devouring monsters.",imperatriz_sub:"by BadKing • dark romance +18",ler_wattpad:"Read on Wattpad",ler_spirit:"Read on Spirit",capitulos:"Portuguese • chapters Mon / Wed / Fri",portugues:"Português",ingles:"English",coreano:"한국어",kindle:"Season 1 complete as an ebook on Amazon Kindle.",em_breve:"coming soon",ebook:"Ebook on Amazon Kindle",producao:"Season 1 in production.",doc_home:"BadKing — Works",doc_infernal:"The Infernal World — BadKing",doc_imperatriz:"The Empress Fell in Love with the Court Jester — BadKing"},
+ko:{obras:"작품",voltar:"← 작품",infernal_gancho:"그는 노예의 아들로 다시 태어나, 죽으라고 광산에 던져졌다 — 그리고 괴물을 포식하며 돌아왔다.",infernal_sub:"by BadKing • 다크 판타지 이세계 +18",imperatriz_titulo:"여제는 궁정 광대와 사랑에 빠졌다",imperatriz_gancho:"제국에서 가장 존경받는 여제. 아무도 진지하게 여기지 않던 광대. 그리고 매일 밤 그를 조금씩 타락시키는 그녀.",imperatriz_card:"다크 로맨스 +18. 제국에서 가장 존경받는 여제, 아무도 진지하게 여기지 않던 광대 — 그리고 그를 타락시키는 그녀.",infernal_card:"다크 판타지 이세계 +18. 그는 노예의 아들로 다시 태어나, 죽으라고 광산에 던져졌다 — 그리고 괴물을 포식하며 돌아왔다.",imperatriz_sub:"by BadKing • 다크 로맨스 +18",ler_wattpad:"Wattpad에서 읽기",ler_spirit:"Spirit에서 읽기",capitulos:"포르투갈어 • 월 / 수 / 금 연재",portugues:"Português",ingles:"English",coreano:"한국어",kindle:"시즌 1 완결, Amazon Kindle 전자책으로 만나보세요.",em_breve:"준비 중",ebook:"Amazon Kindle 전자책",producao:"시즌 1 제작 중.",doc_home:"BadKing — 작품",doc_infernal:"The Infernal World — BadKing",doc_imperatriz:"여제는 궁정 광대와 사랑에 빠졌다 — BadKing"}};
+const NOMES={pt:"PT-BR",en:"EN",ko:"한국어"};
+function aplicar(lang){
+  document.documentElement.lang={pt:"pt-BR",en:"en",ko:"ko"}[lang];
+  document.getElementById("langAtual").textContent=NOMES[lang];
+  document.querySelectorAll("[data-i18n]").forEach(el=>{const k=el.dataset.i18n;if(T[lang][k])el.textContent=T[lang][k];});
+  const chave=document.body.dataset.doc; if(chave&&T[lang][chave])document.title=T[lang][chave];
+}
+function detectar(){
+  const salvo=localStorage.getItem("badking-lang");
+  if(salvo&&T[salvo])return salvo;
+  const nav=(navigator.language||"en").toLowerCase();
+  if(nav.startsWith("ko"))return "ko";
+  if(nav.startsWith("pt"))return "pt";
+  return "en";
+}
+aplicar(detectar());
+const menu=document.getElementById("langMenu");
+document.getElementById("langBtn").addEventListener("click",()=>{menu.hidden=!menu.hidden;});
+menu.querySelectorAll("button").forEach(b=>b.addEventListener("click",()=>{
+  localStorage.setItem("badking-lang",b.dataset.lang);
+  aplicar(b.dataset.lang); menu.hidden=true;
+}));
+document.addEventListener("click",e=>{if(!e.target.closest(".lang"))menu.hidden=true;});
+</script>
+</main></body></html>
